@@ -1,0 +1,25 @@
+{
+  "migIndex": 1,
+  "data": [
+    {
+      "path": "src/assets/fonts/HindFreeSans.ttf",
+      "sha1": "7ee5c573e3d3c1a8101befa7d89224c462c33554"
+    },
+    {
+      "path": "src/assets/fonts/titania_regular.ttf",
+      "sha1": "a4ef47340b7b1545091f280bd76d46ea66237900"
+    },
+    {
+      "path": "src/assets/fonts/HERO.OTF",
+      "sha1": "1c08357af7ecb4b2524743bf17c49d86c6d8ee5a"
+    },
+    {
+      "path": "src/assets/fonts/titania_outline.ttf",
+      "sha1": "f9cef2c4d3825180baadafcd02b851c63da7e2a6"
+    },
+    {
+      "path": "src/assets/fonts/titania_shadow.ttf",
+      "sha1": "5ac3c1049ccec01a712b0cf1d8833de085af02a0"
+    }
+  ]
+}

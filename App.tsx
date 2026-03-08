@@ -6,20 +6,25 @@
  */
 
 import { NewAppScreen } from '@react-native/new-app-screen';
+import { GestureHandlerRootView } from 'react-native-gesture-handler';
 import { StatusBar, StyleSheet, useColorScheme, View } from 'react-native';
 import {
   SafeAreaProvider,
   useSafeAreaInsets,
 } from 'react-native-safe-area-context';
+import RootNavigator from './src/navigation/RootNavigator';
+import GenericTouchable from 'react-native-gesture-handler/lib/typescript/components/touchables/GenericTouchable';
+import './src/localization/i18n';
 
 function App() {
   const isDarkMode = useColorScheme() === 'dark';
 
   return (
+     <GestureHandlerRootView style={{ flex: 1 }}>
     <SafeAreaProvider>
-      <StatusBar barStyle={isDarkMode ? 'light-content' : 'dark-content'} />
-      <AppContent />
+      <RootNavigator />
     </SafeAreaProvider>
+    </GestureHandlerRootView>
   );
 }
 
